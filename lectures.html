@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lectures — Hannah Writes</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js for interactive graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="topbar">
+    <div class="container navbar">
+      <div class="brand">💜 Hannah Writes</div>
+      <button class="menu-toggle" aria-label="menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-link>Home</a></li>
+        <li><a href="lectures.html" data-link>Lectures</a></li>
+        <li><a href="about.html" data-link>About Us</a></li>
+        <li><a href="contact.html" data-link>Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container main-area">
+    <h2 class="page-title section-animated">Lectures — Table of Contents</h2>
+    <p class="muted section-animated">Click a lesson title to jump to its section.</p>
+
+    <nav class="toc section-animated">
+      <ol>
+        <li><a href="#lesson1">Lesson 1 — ABC’s of Technical Writing</a></li>
+        <li><a href="#lesson2">Lesson 2 — Types of Technical Paper</a></li>
+        <li><a href="#lesson3">Lesson 3 — Parts of a Letter</a></li>
+        <li><a href="#lesson4">Lesson 4 — Graphs & Charts (interactive)</a></li>
+      </ol>
+    </nav>
+
+    <!-- LESSON 1 -->
+    <section id="lesson1" class="lecture-section section-animated">
+      <h3>Lesson 1 — The ABC’s of Technical Writing</h3>
+      <p>
+        The core principles of technical writing are <strong>Accuracy</strong>, <strong>Brevity</strong>, and <strong>Clarity</strong>.
+        Applying these ensures technical information is reliable, concise, and easy to understand by the intended audience.
+      </p>
+
+      <h4>Accuracy</h4>
+      <p>
+        Accuracy means verifying facts, numbers, steps and terminology. Cite sources where appropriate and test any procedures you describe.
+        A single incorrect step in instructions can break a user’s workflow.
+      </p>
+
+      <h4>Brevity</h4>
+      <p>
+        Brevity focuses on removing unnecessary words while retaining full meaning.
+        Use lists, short paragraphs, and active voice. Replace long phrases with precise alternatives.
+      </p>
+
+      <h4>Clarity</h4>
+      <p>
+        Clarity is achieved by organizing content logically (headings, numbered steps), defining terms, and avoiding ambiguous words.
+        Use visuals and examples to reinforce complex ideas.
+      </p>
+
+      <h4>Practical Tips</h4>
+      <ul>
+        <li>Use consistent terminology across the document.</li>
+        <li>Write steps as commands (e.g., “Click Save”, not “You should click Save”).</li>
+        <li>Test instructions on a fresh user or device to find assumptions you missed.</li>
+      </ul>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- LESSON 2 -->
+    <section id="lesson2" class="lecture-section section-animated">
+      <h3>Lesson 2 — Types of Technical Paper</h3>
+      <p>
+        Different purposes require different document types. Choose format based on audience (end-user vs expert) and the document's goal (inform, instruct, persuade).
+      </p>
+
+      <h4>Common Types</h4>
+      <ul>
+        <li><strong>User Manuals:</strong> Step-by-step guides with safety notes, prerequisites, UI screenshots (or placeholders), and troubleshooting sections.</li>
+        <li><strong>Technical Reports:</strong> Structured documents describing methods, data, analysis, and conclusions. Include an abstract, methodology, and references.</li>
+        <li><strong>Proposals:</strong> Present a solution and justify it with benefits, costs, and timeline. Aim to persuade decision-makers.</li>
+        <li><strong>SOPs (Standard Operating Procedures):</strong> Exact steps to ensure repeatability and compliance; written in imperative, highly specific language.</li>
+        <li><strong>API / Developer Docs:</strong> Reference-style docs with endpoints, parameters, code snippets, and examples for developers.</li>
+      </ul>
+
+      <h4>Formatting & Structure</h4>
+      <p>
+        Use a clear title, table of contents (if long), numbered headings, enumerated steps, and labeled figures/tables. For long docs, include an executive summary for busy readers.
+      </p>
+
+      <h4>Example — Short Manual Outline</h4>
+      <ol>
+        <li>Title Page</li>
+        <li>Revision History</li>
+        <li>Safety/Prerequisites</li>
+        <li>Installation</li>
+        <li>Using the Product</li>
+        <li>Troubleshooting</li>
+        <li>Appendix (specs, glossary)</li>
+      </ol>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- LESSON 3 -->
+    <section id="lesson3" class="lecture-section section-animated">
+      <h3>Lesson 3 — Parts of a Letter (Formal Technical Letters)</h3>
+      <p>
+        Formal letters remain important for official communications, requests, and confirmations. They must be structured and polite.
+      </p>
+
+      <h4>Parts of a Formal Letter</h4>
+      <ol>
+        <li><strong>Sender Address & Date</strong> — top-left or letterhead.</li>
+        <li><strong>Recipient Address</strong> — full name, title, organization, address.</li>
+        <li><strong>Salutation</strong> — e.g., “Dear Ms. Reyes:”</li>
+        <li><strong>Body</strong> — short paragraphs: purpose (intro), details (middle), action/request (closing).</li>
+        <li><strong>Complimentary Close</strong> — “Sincerely,” “Respectfully,”</li>
+        <li><strong>Signature & Name</strong> — handwritten or typed with designation.</li>
+      </ol>
+
+      <h4>Sample Letter (Template)</h4>
+      <pre class="example-letter">
+Hannah T. Borsoto
+City College of Calapan
+November 1, 2025
+
+Mr. Antonio Reyes
+Head, Curriculum Office
+City College of Calapan
+
+Dear Mr. Reyes,
+
+I am writing to request permission to present our technical writing project at the upcoming student symposium.
+Our team will demonstrate practical documentation examples and interactive visualizations.
+
+Thank you for considering our request. I look forward to your response.
+
+Sincerely,
+Hannah T. Borsoto
+      </pre>
+
+      <h4>Style Tips</h4>
+      <ul>
+        <li>Use formal tone but remain concise.</li>
+        <li>Include contact info and any attachments referenced.</li>
+        <li>Proofread for grammar and factual accuracy.</li>
+      </ul>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- LESSON 4 -->
+    <section id="lesson4" class="lecture-section section-animated">
+      <h3>Lesson 4 — Graphs & Charts (with interactive examples)</h3>
+      <p>
+        Visuals communicate complex data quickly. Choose the right chart for the question you want the data to answer.
+      </p>
+
+      <h4>When to use which:</h4>
+      <ul>
+        <li><strong>Line chart:</strong> trend or change over time.</li>
+        <li><strong>Bar chart:</strong> compare values across categories.</li>
+        <li><strong>Pie chart:</strong> show proportions of a whole (use sparingly).</li>
+        <li><strong>Table:</strong> exact values or many columns — use for precise lookup.</li>
+      </ul>
+
+      <h4>Interactive Examples</h4>
+      <p>Below are live examples (changeable data in `script.js`).</p>
+
+      <div class="chart-container">
+        <h5>Bar — Product Usage (Example)</h5>
+        <canvas id="barChart"></canvas>
+      </div>
+
+      <div class="chart-container">
+        <h5>Line — Weekly Visits (Example)</h5>
+        <canvas id="lineChart"></canvas>
+      </div>
+
+      <div class="chart-container">
+        <h5>Pie — Response Distribution (Example)</h5>
+        <canvas id="pieChart"></canvas>
+      </div>
+
+      <h4>Design Tips for Visuals</h4>
+      <ul>
+        <li>Label axes and units clearly.</li>
+        <li>Keep color palettes consistent and accessible (high contrast for data lines/bars).</li>
+        <li>Provide brief captions or a one-sentence takeaway below the chart.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Hannah Writes — Hannah T. Borsoto (BSIS, Section C)</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

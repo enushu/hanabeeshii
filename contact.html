@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Hannah Writes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="topbar">
+    <div class="container navbar">
+      <div class="brand">💜 Hannah Writes</div>
+      <button class="menu-toggle" aria-label="menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" data-link>Home</a></li>
+        <li><a href="lectures.html" data-link>Lectures</a></li>
+        <li><a href="about.html" data-link>About Us</a></li>
+        <li><a href="contact.html" data-link>Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container main-area">
+    <section class="section-animated contact-card">
+      <h2>Contact</h2>
+      <p>If you'd like to reach Hannah, please email her or send a message below:</p>
+      <p><strong>Email:</strong> <a href="mailto:hannah.t.borsoto@example.com">hannah.t.borsoto@example.com</a></p>
+
+      <form id="contactForm" class="contact-form">
+        <label><input name="name" type="text" placeholder="Your name" required></label>
+        <label><input name="email" type="email" placeholder="Your email" required></label>
+        <label><textarea name="message" rows="5" placeholder="Your message" required></textarea></label>
+        <div class="form-row">
+          <button type="submit" class="btn primary">Send Message</button>
+          <button type="reset" class="btn">Reset</button>
+        </div>
+      </form>
+
+      <div id="formStatus" class="muted" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2025 Hannah Writes — Contact</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

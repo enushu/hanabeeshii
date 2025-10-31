@@ -1,0 +1,87 @@
+/* ---------- Base & Layout ---------- */
+:root{
+  --bg-1:#f3e5f5; /* pale lilac */
+  --bg-2:#ede7f6; /* soft lavender */
+  --solid:#9575cd; /* solid nav */
+  --accent:#d1c4e9; /* highlight */
+  --text:#3e1f47; /* dark purple text */
+  --card:#fff; 
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(180deg,var(--bg-1),var(--bg-2));
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  scroll-behavior:smooth;
+}
+
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+
+/* ---------- Top solid navbar ---------- */
+.topbar{position:sticky;top:0;z-index:100;background:var(--solid);box-shadow:0 4px 10px rgba(0,0,0,0.08)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem}
+.brand{color:#fff;font-weight:700;font-size:1.25rem}
+.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer}
+.nav-links{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0}
+.nav-links a{color:#fff;text-decoration:none;padding:.45rem .6rem;border-radius:8px;font-weight:600;display:inline-block}
+.nav-links a:hover{background:rgba(255,255,255,0.06)}
+.nav-links a.active{background:var(--accent);color:var(--text);box-shadow:0 6px 18px rgba(129,90,161,0.12)}
+
+/* ---------- Hero / main area ---------- */
+.main-area{padding:2rem 1rem 4rem}
+.hero{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.5)); padding:2.2rem;border-radius:12px;text-align:center;box-shadow:0 6px 20px rgba(52,31,88,0.06)}
+.hero h1{font-size:clamp(1.6rem,2.8vw,2.6rem);margin:.2rem 0}
+.hero h1 span{color:var(--solid)}
+.lead{color:rgba(62,31,71,0.85);margin:1rem 0}
+.cta-row{display:flex;gap:.8rem;justify-content:center}
+
+/* ---------- Buttons & cards ---------- */
+.btn{display:inline-block;padding:.55rem 1rem;border-radius:999px;border:1px solid rgba(0,0,0,0.04);text-decoration:none}
+.btn.primary{background:var(--solid);color:#fff;border:0}
+.btn.primary:hover{background:#7e57c2}
+
+/* small cards (home) */
+.card{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(52,31,88,0.04);margin-top:1rem}
+
+/* ---------- Lectures styling (stacked) ---------- */
+.lecture-section{background:var(--card);padding:1.6rem;border-radius:12px;margin:2rem auto;border-left:8px solid var(--solid);box-shadow:0 8px 20px rgba(52,31,88,0.06);max-width:860px}
+.lecture-section h3{margin-top:0;color:var(--solid);padding-bottom:.5rem;border-bottom:2px solid rgba(209,196,233,0.35)}
+.lecture-section h4{color:#6b4390;margin-top:1rem}
+.lecture-section ul, .lecture-section ol{margin-left:1.25rem;line-height:1.7}
+.divider{height:1px;background:var(--accent);border:0;margin:2.5rem auto;width:60%}
+.example-letter{background:#fbf8ff;padding:1rem;border-radius:8px;font-family:monospace;white-space:pre-wrap;overflow:auto}
+
+/* ---------- About / Contact cards ---------- */
+.about-card, .contact-card{background:var(--card);padding:1.6rem;border-radius:12px;margin:1.5rem auto;max-width:860px;box-shadow:0 6px 18px rgba(52,31,88,0.05)}
+
+/* ---------- Form ---------- */
+.contact-form{display:grid;gap:.8rem;max-width:700px;margin:0 auto}
+.contact-form input,.contact-form textarea{padding:.8rem;border:1px solid #e6d9f2;border-radius:8px;font-size:1rem}
+.form-row{display:flex;gap:.6rem;justify-content:center;margin-top:.5rem}
+.muted{color:rgba(62,31,71,0.6)}
+
+/* ---------- Charts ---------- */
+.chart-container{width:90%;max-width:720px;margin:1.2rem auto;padding:1rem;border-radius:12px;background:#faf7ff;box-shadow:0 6px 14px rgba(52,31,88,0.04)}
+.chart-container h5{margin:.25rem 0 0.6rem;color:#5e368e}
+
+/* ---------- Footer ---------- */
+.site-footer{background:linear-gradient(90deg,var(--solid),#7e57c2);color:#fff;padding:1rem;margin-top:2rem;text-align:center}
+
+/* ---------- Animations ---------- */
+.section-animated{opacity:0;transform:translateY(18px);animation:entrance 0.8s ease forwards;animation-delay:0.08s}
+.section-animated:nth-of-type(2){animation-delay:0.12s}
+@keyframes entrance{to{opacity:1;transform:none}}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .container{padding:.8rem}
+  .nav-links{display:none;flex-direction:column;background:var(--solid);width:100%;padding:1rem 0}
+  .menu-toggle{display:inline-block}
+  .nav-links.active{display:flex}
+  .hero{padding:1.2rem}
+  .lecture-section{margin:1.2rem 0}
+}
